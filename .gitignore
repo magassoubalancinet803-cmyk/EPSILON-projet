@@ -1,0 +1,13 @@
+# Fichiers uploadés par les utilisateurs
+uploads/*
+!uploads/.gitkeep
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
